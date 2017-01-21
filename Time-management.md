@@ -17,4 +17,4 @@ When you click the "Create Invoice" you will see a new modal, where you can conf
 ![image](https://cloud.githubusercontent.com/assets/15610490/22170031/8b8e9960-df79-11e6-8163-7b1abc40787c.png)
 
 ###Invoice
-Read more about invoice.
+[Read more about invoices](https://github.com/Bottelet/Flarepoint-crm/wiki/Invoice)
