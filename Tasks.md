@@ -6,4 +6,5 @@ A task has two different statuses, open and completed, to keep track of whether 
 ![image](https://cloud.githubusercontent.com/assets/15610490/22169799/6990e5cc-df77-11e6-8676-1b5ff73c26dc.png)
 
 ##Time management
-Read more about how you can insert time spend on a task and generate an invoice from the hours inserted.
+[Read more about time management](https://github.com/Bottelet/Flarepoint-crm/wiki/Time-management)
+and how you can insert time spent on a task and generate an invoice from the hours inserted.
