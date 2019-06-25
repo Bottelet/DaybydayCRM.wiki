@@ -13,6 +13,7 @@
     php artisan migrate --seed
     php artisan key:generate
 ```
+- configure your web server according to the web server configuration steps here to get pretty URLs: https://laravel.com/docs/5.8#web-server-configuration
 - login in with these credentials  Mail: admin@admin.com Password: admin123 (Can be changed in the dashboard)
 - DONE
 
