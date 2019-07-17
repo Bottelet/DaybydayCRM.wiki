@@ -1,5 +1,3 @@
-## Insertion of dummy data
-
 If you want to just play around and test the CRM, you can very easily insert dummy data after completing the installation steps. Simply issue the following command to insert dummy data:
 ```
 php artisan db:seed --class=DummyDatabaseSeeder
