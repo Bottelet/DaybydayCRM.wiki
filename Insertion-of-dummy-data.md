@@ -1,13 +1,7 @@
-##Insertion of dummy data
+## Insertion of dummy data
 
-If you want to just play around and test the CRM, you can very easily insert dummy data after completing the installation steps, follow the commands below.
-
+If you want to just play around and test the CRM, you can very easily insert dummy data after completing the installation steps. Simply issue the following command to insert dummy data:
 ```
-    php artisan db:seed --class=UsersDummyTableSeeder (Creates 5 extra users and are required)
-    php artisan db:seed --class=ClientsDummyTableSeeder (Creates 50 new clients)
-    php artisan db:seed --class=TasksDummyTableSeeder (Creates 130 tasks, requires clients & users seeding)
-    php artisan db:seed --class=LeadsDummyTableSeeder (Creates 30 leads, requires clients & users seeding)
-    
+php artisan db:seed --class=DummyDatabaseSeeder
 ```
-
-All of these will fill the database with client, tasks, leads etc, to give a fast example of how the CRM works, it is important, that nothing else is done as some of the data is inserted to work with a specific ID.
+This will create 5 users, 50 clients, 50 contacts, 130 tasks and 30 leads. You should only perform this step on a brand new installation of Flarepoint, since it assumes certain IDs and such when inserting the dummy data.
