@@ -1,4 +1,4 @@
-Welcome to the Flarepoint-crm wiki!
+Welcome to the Flarepoint CRM wiki!
 
 ## Get started
 * [Installation](https://github.com/Bottelet/Flarepoint-crm/wiki/Install)
