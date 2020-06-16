@@ -21,9 +21,11 @@ https://laravel.com/docs/7.x/installation
 - DONE
 
 The above is required that you have PHP, MySQL, etc. installed locally on your computer somehow maybe, for other options look at Laravel's recommendations:
-[Homestread](https://laravel.com/docs/7.x/homestead)
-[Valet](https://laravel.com/docs/7.x/valet)
+* [Homestread](https://laravel.com/docs/7.x/homestead)
+* [Valet](https://laravel.com/docs/7.x/valet)
 
-Or if you prefer `Docker` take a look at the Readme for setting the CRM up with [Docker](https://github.com/Bottelet/flarepoint-crm/wiki/Install-using-Docker)
+Or if you prefer `Docker` take a look at the Readme for setting the CRM up with 
+* [Docker](https://github.com/Bottelet/flarepoint-crm/wiki/Install-using-Docker)
 
-You can now very easily insert dummy data into the CRM. For more info look at [Insertion of dummy data](https://github.com/Bottelet/Flarepoint-crm/wiki/Insertion-of-dummy-data)
+### Next Steps
+You can now easily insert dummy data into the CRM, or start using it freely [Insertion of dummy data](https://github.com/Bottelet/Flarepoint-crm/wiki/Insertion-of-dummy-data)
