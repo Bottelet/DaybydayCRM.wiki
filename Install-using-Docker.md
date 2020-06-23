@@ -20,6 +20,12 @@ To get credentials of other services you may want to see [docker-compose.yml](ht
 
 ### Debugging
 Sometimes you may need to bash into a specific container for debugging purposes. To do that:
+
 ```
-docker exec -i -t {CONTAINER_ID} bash
+docker ps
 ```
+
+```
+docker exec -it {CONTAINER_ID} bash
+```
+You can also use `docker-compose exec {CONTAINER_NAME} bash`
