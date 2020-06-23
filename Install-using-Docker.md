@@ -9,11 +9,10 @@ To browse the CRM, you can go to [localhost:8000](http://localhost:8000/)
 
 The ports of all the services like MySQL, Redis, etc. were intentionally changed to custom ones to not to conflict with the default ones that may be installed and running on machine. For example, to connect to MySQL here is the credentials:
 ```
-host: 127.0.0.1
+host: localhost
 username: root
 password: root
-database: flarepoint
-port: 3307
+database: daybyday
 ```
 
 To get credentials of other services you may want to see [docker-compose.yml](https://github.com/Bottelet/Flarepoint-crm/blob/master/docker-compose.yml) and docker files under [.docker](https://github.com/Bottelet/Flarepoint-crm/tree/master/.docker)
