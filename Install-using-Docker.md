@@ -5,8 +5,6 @@ On the project path where [CRM](https://github.com/Bottelet/Flarepoint-crm) is c
 If nothing goes wrong you should see a couple of containers are running on your machine. To see them you can type:
 `docker ps`
 
-To browse the CRM, you can go to [localhost:80](http://localhost:80/)
-
 For example, to connect to MySQL here is the credentials:
 ```
 host: localhost
@@ -14,21 +12,21 @@ username: root
 password: root
 database: daybyday
 ```
-In your `environment file` insert your configuration
+
+**Getting started:**
+
+The last couple of steps, from outside your docker container run the following commands:
 ```
-DB_HOST=localhost
-DB_DATABASE=daybyday
-DB_USERNAME=root
-DB_PASSWORD=root
-
-CACHE_DRIVER=redis
-REDIS_HOST=redis
-REDIS_PASSWORD=null
-REDIS_PORT=6379
-
+docker-compose exec php composer install
+docker-compose exec php php artisan migrate --seed
 ```
+To browse the CRM, you can go to [localhost:80](http://localhost:80/). 
 
-To get credentials of other services you may want to see [docker-compose.yml](https://github.com/Bottelet/Flarepoint-crm/blob/master/docker-compose.yml) and docker files under [.docker](https://github.com/Bottelet/Flarepoint-crm/tree/master/.docker)
+**login in with these credentials**
+
+Mail: **admin@admin.com**
+
+Password: **admin123**
 
 
 ### Debugging
