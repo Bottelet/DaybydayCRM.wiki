@@ -5,14 +5,27 @@ On the project path where [CRM](https://github.com/Bottelet/Flarepoint-crm) is c
 If nothing goes wrong you should see a couple of containers are running on your machine. To see them you can type:
 `docker ps`
 
-To browse the CRM, you can go to [localhost:8000](http://localhost:8000/)
+To browse the CRM, you can go to [localhost:80](http://localhost:80/)
 
-The ports of all the services like MySQL, Redis, etc. were intentionally changed to custom ones to not to conflict with the default ones that may be installed and running on machine. For example, to connect to MySQL here is the credentials:
+For example, to connect to MySQL here is the credentials:
 ```
 host: localhost
 username: root
 password: root
 database: daybyday
+```
+In your `environment file` insert your configuration
+```
+DB_HOST=localhost
+DB_DATABASE=daybyday
+DB_USERNAME=root
+DB_PASSWORD=root
+
+CACHE_DRIVER=redis
+REDIS_HOST=redis
+REDIS_PASSWORD=null
+REDIS_PORT=6379
+
 ```
 
 To get credentials of other services you may want to see [docker-compose.yml](https://github.com/Bottelet/Flarepoint-crm/blob/master/docker-compose.yml) and docker files under [.docker](https://github.com/Bottelet/Flarepoint-crm/tree/master/.docker)
