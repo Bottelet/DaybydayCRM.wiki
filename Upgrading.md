@@ -1,3 +1,0 @@
-Since Flarepoint is currently in active development, upgrading can be a moving target. Our best recommendation at the moment is to read the notes included with each release (see [Releases](https://github.com/Bottelet/Flarepoint-crm/releases)). So if you're currently on 1.1.6, check out the latest version and read the release notes for all the releases after 1.1.6.
-
-For the next major release (2.0), there will be comprehensive installation and upgrade instructions. Installation will also move to a ZIP-based download rather than cloning the Github repo.
