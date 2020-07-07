@@ -19,6 +19,9 @@ The last couple of steps, from outside your docker container run the following c
 ```
 docker-compose exec php composer install
 docker-compose exec php php artisan migrate --seed
+docker-compose exec php npm install
+docker-compose exec php npm run dev    
+    
 ```
 To browse the CRM, you can go to [localhost:80](http://localhost:80/). 
 
