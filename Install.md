@@ -14,6 +14,8 @@ https://laravel.com/docs/7.x/installation
     composer install
     php artisan migrate --seed
     php artisan key:generate
+    npm install 
+    npm run dev
 ```
 - login in with these credentials  
      Mail: admin@admin.com 
