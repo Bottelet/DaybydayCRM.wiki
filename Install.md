@@ -5,7 +5,7 @@ https://laravel.com/docs/7.x/installation
 
 **Basic How to**
 
-- Insert project into empty folder/ `git clone https://github.com/Bottelet/Flarepoint-crm.git`
+- Insert project into empty folder/ `git clone https://github.com/Bottelet/DaybydayCRM.git`
 - Create an empty database
 - Copy the .env.example to .env
 - Configure your database config in either `config/database.php` or in your `.env` file
